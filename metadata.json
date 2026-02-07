@@ -1,0 +1,8 @@
+{
+  "name": "SchoolFind - Modern School Lost & Found",
+  "description": "A comprehensive, mobile-first Lost & Found platform for schools featuring smart matching, anonymous chat, and administrative moderation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
